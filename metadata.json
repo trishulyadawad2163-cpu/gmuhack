@@ -1,0 +1,5 @@
+{
+  "name": "Copy of LungScan AI",
+  "description": "AI-Powered Early Lung Cancer Screening application. Detects potential abnormalities in chest X-rays in seconds, providing risk scores and visual heatmaps to aid early diagnosis.",
+  "requestFramePermissions": []
+}
